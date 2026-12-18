@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <!-- basic meta -->
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Nasa Form</title>
+
+            <!-- SEO -->
+            <meta name="description" content="NASA astronaut login form: enter your astronaut name, email and password to access mission control.">
+            <meta name="keywords" content="NASA, NASA form, astronaut login, space, login form, HTML CSS JavaScript project">
+            <meta name="author" content="Mohammad Al Sukkar">
+
+            <!-- open graph -->
+            <meta property="og:type" content="website">
+            <meta property="og:title" content="Nasa Form">
+            <meta property="og:description" content="NASA astronaut login form: enter your astronaut name, email and password to access mission control.">
+            <meta property="og:image" content="./NASA.png">
+            <meta property="og:url" content="https://nasa-form.com">
+
+            <!-- favicon -->
+            <link rel="icon" type="image/png" href="./NASA.png">
+
+            <!-- styles -->
+            <link rel="stylesheet" href="./index.css">
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <img class="nasa-logo" src="./NASA.png" alt="Nasa logo">
+        </header>
+        <main>
+            <form>
+                <label for="astronaut-name">Astronaut Name 👩‍🚀</label>
+                <input id="astronaut-name" type="text" placeholder="Full name" name="astronaut-name" minlength="2" maxlength="50" required>
+
+                <label for="astronaut-email">Astronaut Email</label>
+                <input id="astronaut-email" type="email" placeholder="example@email.com" name="astronaut-email" minlength="6" maxlength="100" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Password (8-20)" name="password" minlength="8" maxlength="20" required>
+                <button type="submit" id="submit-btn">Submit</button>
+            </form>
+        </main>
+        <footer></footer>
+        <script src="./index.js"></script>
+    </body>
+</html>

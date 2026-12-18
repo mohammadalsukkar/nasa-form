@@ -1,0 +1,15 @@
+{
+  "name": "nasa-form",
+  "description": "A NASA astronaut login form built with HTML, CSS and JavaScript",
+  "author": "Mohammad Al Sukkar",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
